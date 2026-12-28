@@ -1,0 +1,10 @@
+source 'https://rubygems.org'
+
+gem "ruby_wasm"
+gem "js"
+gem "nokogiri", git: "https://github.com/Largo/nokogiri-pure"
+gem "gollum-lib", path: "../gollum-lib"
+gem "gollum-isomorphic_adapter", path: "../gollum-isomorphic_adapter"
+gem "ostruct", '~> 0.6'
+
+gem "gollum", path: "."
